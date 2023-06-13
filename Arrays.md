@@ -1,4 +1,5 @@
 **3. Arrays**
+
 We have 2 2d arrays for this project.
 * heatArray
 * heatArrayAfter
