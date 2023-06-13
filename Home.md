@@ -1,4 +1,4 @@
-1. Home Page
+
 SimFlat Project
 
 This project uses a Numerical Analysis method called Sequential Transformation by Regression Factors (STRF) to depict the flow of heat from a hot spot to its surrounding on the same slab. Heat flow is calculated and iterated as temperature changes in all directions. The thermal diffusivity of copper was used for our project.
