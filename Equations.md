@@ -1,5 +1,5 @@
-2. Equations
-Transformation Factor:
+**2. Equations**
+**Transformation Factor:**
 
 G = (Tu - (1 + 2.σ).TL))/2.ω
 
@@ -15,11 +15,11 @@ The dial factor "σ" is found using the following equation:
 
 In this simulation Gmin = 10E-5℃ Boundary conditions:
 
-Tu > TL
-σi > 0 for all ωi
-ωi > 1
-Gi > 0 for all temperatures TL --> Tu at an average σ
-The dial factor decides how fast the temperatures varies.
+* Tu > TL
+* σi > 0 for all ωi
+* ωi > 1
+* Gi > 0 for all temperatures TL --> Tu at an average σ
+* The dial factor decides how fast the temperatures varies.
 
 Derived Equation using transformation factor and dial factor:
 
